@@ -4,7 +4,7 @@ The motivation behind finding the solution is a complete restoration of lost bea
 The dentists ensure the implanted crowns appear similar to the natural teeth of their patients. Nobody will notice that the patients underwent the dental implant procedure. 
 Listed below are some of the reasons why people with missing teeth need implants.
 
-[Read Also: Use Easy Home Remedies To Stop Cold And Cough](http://www.blog.kayawell.com/use-easy-home-remedies-to-stop-cold-and-cough)
+Read Also:[Use Easy Home Remedies To Stop Cold And Cough](http://www.blog.kayawell.com/use-easy-home-remedies-to-stop-cold-and-cough)
 
 **Improve appearance**
 Availability of the teeth stimulates the growth of the jawbone. When most of the teeth are missing, the jawbone will no longer grow. It will slowly begin to waste away. Lack of jawbone growth will have an immediate effect on the facial structure. 
@@ -20,7 +20,7 @@ The only alternative to dental implants is the tooth-supported bridges. The dent
 The dental implants remain stationary during movement. Hence, they never injure gums or compromise oral health.
 
 
-[Read Also: Find A Good Doctor Nearby You With Easy Tips](http://www.blog.kayawell.com/home-remedies-to-get-rid-of-yellow-teeth)
+Read Also:[Find A Good Doctor Nearby You With Easy Tips](http://www.blog.kayawell.com/home-remedies-to-get-rid-of-yellow-teeth)
 
 **Care for teeth**
 Cleaning the teeth after implant installation is quite easy. The implants do not need special care. Regular brushing and flossing of the teeth are enough. The implanted crowns cannot be affected by cavities. Hence, they cannot spread infections to natural teeth. 
